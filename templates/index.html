@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emergency Shake System</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+<h2>📱 Emergency Shake System</h2>
+
+<p id="status">Waiting for action...</p>
+
+<button onclick="enableSensors()">Enable Sensors (Mobile)</button>
+
+<br><br>
+
+<video id="camera" autoplay playsinline width="300"></video>
+<canvas id="canvas" style="display:none;"></canvas>
+
+<audio id="alarm" src="/static/alarm.mp3"></audio>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
